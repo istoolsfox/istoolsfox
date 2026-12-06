@@ -32,17 +32,9 @@
 | lolPing | feat(emotes): send the chosen effect with the emote | [#92](https://github.com/darrenprx/lolPing/pull/92) |
 | lolPing | feat(emotes): give imported emotes selectable signature effects | [#90](https://github.com/darrenprx/lolPing/pull/90) |
 | lolPing | test(rooms): give the emote cache eviction test room for a busy runner | [#95](https://github.com/darrenprx/lolPing/pull/95) |
-| qingjian | feat(core): 按读音键泛化输入串选择 | [#655](https://github.com/qingjian-team/qingjian/pull/655) |
-| qingjian | feat(learning): 学习数据时间衰减（牛顿冷却） | [#654](https://github.com/qingjian-team/qingjian/pull/654) |
-| qingjian | feat(cli): 从输入日志挖词库缺词 | [#657](https://github.com/qingjian-team/qingjian/pull/657) |
 | lolPing | macOS：修复设置窗口在 Dock 最小化/恢复动画期间侧边栏失去填充 | [#58](https://github.com/darrenprx/lolPing/pull/58) |
 | lolPing | 房间成员之间传输自定义表情的静态图（修复 #49） | [#77](https://github.com/darrenprx/lolPing/pull/77) |
-| qingjian | fix(windows): 候选窗贴上方时避开自身阴影带 | [#260](https://github.com/qingjian-team/qingjian/pull/260) |
-| qingjian | fix(windows): 候选窗锚点折叠到组句起点，残片矩形补回整行 | [#259](https://github.com/qingjian-team/qingjian/pull/259) |
-| qingjian | fix(core): 全角标点下 shift+方括号出直角引号 | [#253](https://github.com/qingjian-team/qingjian/pull/253) |
 | lolPing | Defer SendInput injections to the message loop (fixes Alt+click system-wide input freeze on Windows) | [#10](https://github.com/darrenprx/lolPing/pull/10) |
-| qingjian | fix(data): 补缺失常用词、称谓与符号层，清理人名碎片噪音 | [#256](https://github.com/qingjian-team/qingjian/pull/256) |
-| qingjian | docs(design): 同步 architecture.md 落后于代码的三处 | [#257](https://github.com/qingjian-team/qingjian/pull/257) |
 | echo | fix(middleware): prevent BodyLimit bypass with contract-compliant readers | [#3087](https://github.com/labstack/echo/pull/3087) |
 | aiohttp | Fix read_chunk() on body parts with a zero Content-Length | [#13760](https://github.com/aio-libs/aiohttp/pull/13760) |
 | typeshed | typing: make Protocol definition reflect runtime | [#16386](https://github.com/python/typeshed/pull/16386) |
