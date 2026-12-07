@@ -21,7 +21,7 @@
 
 <!-- OSS-PRS:START -->
 <details open>
-<summary><h3>🧩 开源贡献 · 24 个 PR 已合并</h3></summary>
+<summary><h3>🧩 开源贡献 · 16 个 PR 已合并</h3></summary>
 
 | 上游项目 | 我的改动 | PR |
 |---|---|---|
